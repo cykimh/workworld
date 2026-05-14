@@ -1,0 +1,6 @@
+{
+  "telemetryEnabled": false,
+  "permission": {
+    "defaultMode": "auto"
+  }
+}

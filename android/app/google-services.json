@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "530675027169",
+    "project_id": "workworld-41a33",
+    "storage_bucket": "workworld-41a33.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:530675027169:android:24771474a2035ca3f43ba0",
+        "android_client_info": {
+          "package_name": "com.saiproject.sai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2pHMmSHNYyW6KGmsCZpTfq3hqm3sd3ts"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
